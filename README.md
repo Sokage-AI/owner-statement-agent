@@ -11,6 +11,7 @@ It drafts. A person reviews and sends. It never touches money.
 [![License: MIT](https://img.shields.io/badge/License-MIT-EE6A1A.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-159%20runs%2C%20all%20passed-4C6A1E.svg)](test-results/)
 [![Models](https://img.shields.io/badge/tested-Claude%20Opus%205%20%7C%20Sonnet%205%20%7C%20Haiku%204.5-1B1715.svg)](FAILURES.md)
+[![Emerging in Awesome AI Agents](https://img.shields.io/badge/Emerging_in-Awesome_AI_Agents-0969da)](https://github.com/NipunaRanasinghe/awesome-ai-agents/blob/main/EMERGING.md)
 
 ## Start here
 
